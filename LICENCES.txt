@@ -1,0 +1,4 @@
+Dar l-Jnoun utilise :
+- PeerJS 1.5.5 - licence MIT - Copyright (c) 2015 Michelle Bu and Eric Zhang - https://peerjs.com
+- Police Rakkas - SIL Open Font License 1.1 - Copyright 2016 The Rakkas Project Authors - https://openfontlicense.org
+- Police Readex Pro - SIL Open Font License 1.1 - Copyright The Readex Pro Project Authors - https://openfontlicense.org
